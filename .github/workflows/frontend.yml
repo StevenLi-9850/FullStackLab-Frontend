@@ -43,5 +43,5 @@ jobs:
     steps:
       - name: Trigger Render deploy
         env:
-          DEPLOY_HOOK: ${{ https://api.render.com/deploy/srv-dcq5md88v5cc7382egr0?key=AWuvCvBUONA }}
+          DEPLOY_HOOK: ${{ secrets.RENDER_DEPLOY_HOOK_URL }}
         run: curl --fail --silent --show-error -X POST "$DEPLOY_HOOK"
