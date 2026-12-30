@@ -1,6 +1,6 @@
-import { createContext, useContext, useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
+import { UserInfoContext } from './useUserInfo';
 
-const UserInfoContext = createContext(null);
 
 const STORAGE_KEY = 'userInfo';
 
@@ -28,7 +28,7 @@ export function UserInfoProvider({children}) {
     const [hasAccount, setHasAccount] = useState(saved.hasAccount || false);
     const [location, setLocation] = useState({...DEFAULT_LOCATION, ...saved.location});
 
-    // Keep the user info across page refreshes
+    
     useEffect(() => {
         try {
             localStorage.setItem(
@@ -64,10 +64,3 @@ export function UserInfoProvider({children}) {
 
 };
 
-export function useUserInfo() {
-    const ctx = useContext(UserInfoContext);
-    if (!ctx) {
-        throw new Error("useUserInfo must be used inside <UserInfoContext>")
-    };
-    return ctx;
-};

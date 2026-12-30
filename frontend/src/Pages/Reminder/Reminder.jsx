@@ -80,7 +80,7 @@ function Reminder() {
         try {
             localStorage.setItem(STORAGE_KEY, JSON.stringify(reminders));
         } catch {
-            
+            // Ignore storage errors
         }
     }, [reminders]);
 

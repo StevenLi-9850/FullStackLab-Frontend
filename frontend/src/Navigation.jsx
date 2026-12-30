@@ -3,7 +3,7 @@ import Nav from 'react-bootstrap/Nav';
 import Navbar from 'react-bootstrap/Navbar';
 import Dropdown from 'react-bootstrap/Dropdown';
 import { Link, NavLink, useNavigate } from 'react-router-dom';
-import { useUserInfo } from './Context/UserInfoContext';
+import { useUserInfo } from './Context/useUserInfo';
 import './Navigation.css';
 
 // Simple person icon, shown in the avatar while the user is a guest

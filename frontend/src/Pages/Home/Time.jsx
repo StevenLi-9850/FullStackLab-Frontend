@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import {useUserInfo} from "../../Context/UserInfoContext";
+import {useUserInfo} from "../../Context/useUserInfo";
 import "./CSS/Time.css";
 
 

@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { useUserInfo } from "../../Context/UserInfoContext";
+import { useUserInfo } from "../../Context/useUserInfo";
 import "./CSS/Calendar.css";
 
 const WEEKDAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];

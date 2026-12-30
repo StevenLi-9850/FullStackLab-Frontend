@@ -2,6 +2,10 @@
 
 ## Frontend
 
+Command of run frontend:
+```
+npm run dev
+```
 ### Hierarchy
 
 ```

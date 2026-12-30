@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import Container from 'react-bootstrap/Container';
 import Form from 'react-bootstrap/Form';
-import { useUserInfo } from '../../Context/UserInfoContext';
+import { useUserInfo } from '../../Context/useUserInfo';
 import './CSS/SignUp.css';
 
 const EMPTY_FORM = { name: '', email: '', password: '', confirm: '' };
