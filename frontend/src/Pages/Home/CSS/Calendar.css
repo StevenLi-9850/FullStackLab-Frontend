@@ -1,0 +1,148 @@
+.calendar {
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+}
+
+
+.calendar-card {
+  box-sizing: border-box;
+  padding: 1.25rem 1.5rem 1rem;
+  background: var(--blue-50);
+  border: 1px solid var(--blue-100);
+  border-radius: 16px;
+  color: var(--blue-900);
+}
+
+
+.calendar-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.calendar-title {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--blue-900);
+}
+
+.calendar-title span {
+  font-weight: 500;
+  color: #64748b;
+}
+
+.calendar-nav {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.calendar-nav button {
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--blue-700);
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.calendar-nav button:hover {
+  background: var(--blue-100);
+}
+
+.calendar-nav .calendar-today-btn {
+  width: auto;
+  padding: 0 0.85rem;
+  border-radius: 999px;
+  background: #ffffff;
+  border: 1px solid var(--blue-100);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.calendar-nav .calendar-today-btn:hover {
+  background: var(--blue-100);
+}
+
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  row-gap: 0;
+  text-align: center;
+}
+
+.calendar-weekdays {
+  padding-bottom: 0.5rem;
+  margin-bottom: 0.25rem;
+  border-bottom: 1px solid var(--blue-100);
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #64748b;
+}
+
+.calendar-weekdays span {
+  border-left: 1px solid var(--blue-100);
+}
+
+.calendar-weekdays span:first-child {
+  border-left: none;
+}
+
+
+.calendar-day {
+  display: grid;
+  place-items: center;
+  height: 2.6rem;
+  border-left: 1px solid var(--blue-100);
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--blue-900);
+  font-variant-numeric: tabular-nums;
+  transition: background 0.15s;
+}
+
+.calendar-day:nth-child(7n + 1) {
+  border-left: none;
+}
+
+.calendar-day b {
+  display: grid;
+  place-items: center;
+  width: 2.3rem;
+  height: 2.3rem;
+  border-radius: 50%;
+  font-weight: inherit;
+  transition: background 0.15s;
+}
+
+.calendar-day:hover {
+  background: var(--blue-100);
+}
+
+.calendar-day--weekend {
+  color: #64748b;
+}
+
+.calendar-day--outside {
+  color: #cbd5e1;
+}
+
+.calendar-day--today b,
+.calendar-day--today:hover b {
+  background: linear-gradient(135deg, var(--blue-700), var(--blue-500));
+  color: #ffffff;
+  font-weight: 700;
+  box-shadow: 0 4px 10px rgba(37, 99, 235, 0.35);
+}
+

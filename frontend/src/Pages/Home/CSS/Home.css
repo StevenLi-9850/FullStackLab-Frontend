@@ -1,0 +1,55 @@
+:root {
+  --blue-50: #eff6ff;
+  --blue-100: #dbeafe;
+  --blue-500: #3b82f6;
+  --blue-700: #1d4ed8;
+  --blue-900: #1e3a8a;
+}
+
+.timeWeatherContainer {
+  margin: 3rem auto 4rem; 
+  background: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(30, 58, 138, 0.18);
+}
+
+.timeWeatherContainer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 1.5rem;
+  background: linear-gradient(135deg, var(--blue-900), var(--blue-500));
+  color: #ffffff;
+}
+
+.timeWeatherContainer-location {
+  margin: 0;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.infoContainer {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.5rem;
+  align-items: stretch;
+  padding: 0.5rem;
+}
+
+.infoContainer .calendar{
+  grid-column: 1/-1;
+}
+
+.footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  color: white;
+  text-align: right;
+  background-color: black;
+  padding: 0 1%;
+  box-sizing: border-box;
+}

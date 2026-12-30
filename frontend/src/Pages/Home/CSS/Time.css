@@ -1,0 +1,89 @@
+.clock {
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+}
+
+.clock-card {
+  width: 220px;
+  background: var(--blue-50);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.clock-face-wrap {
+  display: flex;
+  justify-content: center;
+  padding: 0.75rem 0.75rem 0.25rem;
+}
+
+.clock-face {
+  width: 85%;
+  height: auto;
+  filter: drop-shadow(0 4px 8px rgba(30, 58, 138, 0.2));
+}
+
+.clock-dial {
+  fill: #ffffff;
+  stroke: var(--blue-500);
+  stroke-width: 3;
+}
+
+.clock-tick {
+  stroke: #94a3b8;
+  stroke-width: 1;
+}
+
+.clock-tick-major {
+  stroke: var(--blue-900);
+  stroke-width: 2.5;
+  stroke-linecap: round;
+}
+
+.clock-number {
+  fill: var(--blue-900);
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.clock-hand-hour,
+.clock-hand-minute {
+  stroke: var(--blue-900);
+  stroke-linecap: round;
+}
+
+.clock-hand-hour { stroke-width: 5; }
+.clock-hand-minute { stroke-width: 3.5; }
+
+.clock-hand-second {
+  stroke: var(--blue-500);
+  stroke-width: 1.5;
+  stroke-linecap: round;
+}
+
+.clock-cap {
+  fill: var(--blue-500);
+  stroke: #ffffff;
+  stroke-width: 2;
+}
+
+.clock-digital {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.1rem;
+  padding: 0.25rem 0.75rem 0.75rem;
+  background: transparent;
+  border-top: none;
+}
+
+.clock-time {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--blue-700);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.01em;
+}
+
+.clock-date {
+  font-size: 0.85rem;
+  color: #64748b;
+}

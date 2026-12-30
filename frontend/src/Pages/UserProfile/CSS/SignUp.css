@@ -1,0 +1,114 @@
+.signUpPage {
+    font-family: "Inter", "Segoe UI", Arial, sans-serif;
+    max-width: 480px;
+    margin-top: 32px;
+    margin-bottom: 24px;
+}
+
+.signUpCard {
+    box-sizing: border-box;
+    padding: 1.5rem;
+    background: var(--blue-50);
+    border: 1px solid var(--blue-100);
+    border-radius: 16px;
+    color: var(--blue-900);
+}
+
+.signUpTitle {
+    margin: 0;
+    font-size: 1.4rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    color: var(--blue-900);
+}
+
+.signUpSubtitle {
+    margin: 0.25rem 0 1.25rem;
+    font-size: 0.9rem;
+    color: #64748b;
+}
+
+.signUpField {
+    margin-bottom: 1rem;
+}
+
+.signUpField .form-label {
+    margin-bottom: 0.35rem;
+    font-size: 0.72rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #64748b;
+}
+
+.signUpField .form-control {
+    background: #ffffff;
+    border: 1px solid var(--blue-100);
+    border-radius: 10px;
+    color: var(--blue-900);
+}
+
+.signUpField .form-control:focus {
+    border-color: var(--blue-500);
+    box-shadow: 0 0 0 0.2rem rgba(13, 128, 255, 0.2);
+}
+
+.signUpField .form-control.is-invalid {
+    border-color: #dc3545;
+}
+
+/* Same button style as the rest of the app: solid + white text, flips on hover */
+.signUpBtn {
+    width: 100%;
+    margin-top: 0.5rem;
+    padding: 0.55rem 1.1rem;
+    border-radius: 999px;
+    border: 1px solid var(--blue-500);
+    background: var(--blue-500);
+    color: #ffffff;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.signUpBtn:hover,
+.signUpBtn:focus-visible {
+    background: #ffffff;
+    color: var(--blue-500);
+}
+
+.signUpBtn:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+/* Error banner (used by the login page) */
+.authError {
+    margin-bottom: 1rem;
+    padding: 0.6rem 0.9rem;
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    border-radius: 10px;
+    color: #b91c1c;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+/* "Already have an account?" / "Don't have an account?" line */
+.authSwitch {
+    margin-top: 1.1rem;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #64748b;
+}
+
+.authSwitch a {
+    color: var(--blue-700);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.authSwitch a:hover {
+    text-decoration: underline;
+}

@@ -1,0 +1,318 @@
+.reminderPage {
+    font-family: "Inter", "Segoe UI", Arial, sans-serif;
+    margin-top: 24px;
+    margin-bottom: 0; /* the bottom gap is handled in Reminder.jsx */
+    max-width: 1200px;
+}
+
+
+.reminderLayout {
+    display: grid;
+    grid-template-columns: 3fr 7fr;
+    gap: 24px;
+}
+
+
+.reminderFormColumn,
+.reminderListColumn {
+    min-width: 0;
+    min-height: 0;
+}
+
+/* ---------- Left: form card ---------- */
+.reminderFormColumn {
+    height: 100%;
+}
+
+.reminderFormCard {
+    box-sizing: border-box;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 1.25rem 1.5rem;
+    background: var(--blue-50);
+    border: 1px solid var(--blue-100);
+    border-radius: 5px;
+    color: var(--blue-900);
+    overflow-y: auto;
+}
+
+.formTitle {
+    margin: 0 0 1rem;
+    font-size: 1.25rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    color: var(--blue-900);
+}
+
+.reminderForm {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+}
+
+.reminderForm .form-label {
+    margin-bottom: 0.35rem;
+    font-size: 0.72rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #64748b;
+}
+
+.reminderForm .form-control {
+    background: #ffffff;
+    border: 1px solid var(--blue-100);
+    border-radius: 10px;
+    color: var(--blue-900);
+}
+
+.reminderForm .form-control::placeholder {
+    color: #94a3b8;
+}
+
+.reminderForm .form-control:focus {
+    border-color: var(--blue-500);
+    box-shadow: 0 0 0 0.2rem rgba(13, 128, 255, 0.2);
+}
+
+/* Description takes up all leftover height */
+.descriptionGroup {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-height: 110px;
+}
+
+.descriptionGroup textarea {
+    flex: 1;
+    resize: none;
+}
+
+.formError {
+    margin-bottom: 0.75rem;
+    color: #b91c1c;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.formButtons {
+    display: flex;
+    gap: 8px;
+    margin-top: auto;
+}
+
+.saveButton {
+    flex: 1;
+    background-color: var(--blue-500);
+    border-color: var(--blue-500);
+    border-radius: 5px;
+    font-weight: 600;
+}
+
+.saveButton:hover,
+.saveButton:focus {
+    background-color: var(--blue-600);
+    border-color: var(--blue-600);
+}
+
+.saveButton:active {
+    background-color: var(--blue-700) !important;
+    border-color: var(--blue-700) !important;
+}
+
+.cancelButton {
+    background: #ffffff;
+    border: 1px solid var(--blue-100);
+    border-radius: 5px;
+    color: var(--blue-700);
+    font-weight: 600;
+}
+
+.cancelButton:hover {
+    background: var(--blue-100);
+    border-color: var(--blue-100);
+    color: var(--blue-700);
+}
+
+/* ---------- Right: list ---------- */
+.reminderListColumn {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.reminderHeading {
+    margin: 0 0 1rem;
+    color: var(--blue-900);
+    font-weight: 700;
+}
+
+/* Only the list scrolls; the heading stays put */
+.reminderList {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    padding-right: 6px;
+}
+
+.reminderItem {
+    border-top: 1px solid var(--blue-100);
+    border-right: 1px solid var(--blue-100);
+    border-bottom: 1px solid var(--blue-100);
+}
+
+.reminderItem.beingEdited {
+    background-color: var(--blue-50);
+    box-shadow: 0 0 0 2px var(--blue-500);
+}
+
+.reminderBody {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+/* Text column takes the remaining space and wraps long text */
+.reminderContent {
+    flex: 1;
+    min-width: 0;
+}
+
+.reminderTitleText {
+    color: var(--blue-900);
+    overflow-wrap: anywhere;
+}
+
+.reminderDescription {
+    white-space: pre-wrap; /* keeps the user's line breaks */
+    overflow-wrap: anywhere; /* breaks very long words / strings */
+    word-break: break-word;
+}
+
+/* Buttons never get squeezed or pushed out */
+.reminderActions {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+/* Edit / Delete: solid color + white text, flips to white + colored text on hover */
+.reminderActions .btn.editButton,
+.reminderActions .btn.deleteButton {
+    min-width: 72px;
+    border-width: 1px;
+    border-style: solid;
+    border-radius: 5px;
+    font-weight: 600;
+    color: #ffffff;
+    transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.reminderActions .btn.editButton {
+    background-color: var(--blue-500);
+    border-color: var(--blue-500);
+}
+
+.reminderActions .btn.editButton:hover,
+.reminderActions .btn.editButton:focus-visible,
+.reminderActions .btn.editButton:active {
+    background-color: #ffffff;
+    border-color: var(--blue-500);
+    color: var(--blue-500);
+}
+
+.reminderActions .btn.deleteButton {
+    background-color: #dc3545;
+    border-color: #dc3545;
+}
+
+.reminderActions .btn.deleteButton:hover,
+.reminderActions .btn.deleteButton:focus-visible,
+.reminderActions .btn.deleteButton:active {
+    background-color: #ffffff;
+    border-color: #dc3545;
+    color: #dc3545;
+}
+
+.flagDot {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    margin-right: 8px;
+}
+
+.wrapText {
+    overflow-wrap: anywhere;
+}
+
+/* ---------- Delete modal ---------- */
+.reminderModal .modal-header {
+    background-color: var(--blue-50);
+    border-bottom: 1px solid var(--blue-100);
+}
+
+.reminderModal .modal-title {
+    color: var(--blue-900);
+    font-weight: 700;
+}
+
+/* ---------- Color picker ---------- */
+.colorPicker {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.colorSwatch {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 2px solid transparent;
+    cursor: pointer;
+    padding: 0;
+    transition: transform 0.1s ease;
+}
+
+.colorSwatch:hover {
+    transform: scale(1.1);
+}
+
+.colorSwatch.selected {
+    border-color: var(--blue-900);
+    box-shadow: 0 0 0 2px #fff inset;
+}
+
+/* ---------- Small screens: stack, let the page scroll normally ---------- */
+@media (max-width: 768px) {
+    .reminderPage {
+        margin-bottom: 24px;
+    }
+
+    .reminderLayout {
+        grid-template-columns: 1fr;
+    }
+
+    .reminderFormColumn,
+    .reminderListColumn {
+        height: auto;
+    }
+
+    .reminderFormCard {
+        height: auto;
+        overflow: visible;
+    }
+
+    .descriptionGroup textarea {
+        min-height: 110px;
+    }
+
+    .reminderList {
+        overflow: visible;
+        padding-right: 0;
+    }
+}
