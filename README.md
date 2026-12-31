@@ -1,4 +1,4 @@
-# Full Stack Lab – Frontend
+# FullStackLab – Frontend
 
 A full-stack web application frontend built with React. The application is deployed and publicly accessible through Render.
 
