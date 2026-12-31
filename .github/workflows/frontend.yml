@@ -33,8 +33,7 @@ jobs:
 
       - name: Build
         run: npm run build
-        env:
-          VITE_OPENWEATHER_API_KEY: ${{ secrets.VITE_OPENWEATHER_API_KEY }}
+        
 
   deploy:
     needs: check
